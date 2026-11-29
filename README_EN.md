@@ -1,0 +1,59 @@
+# MediaCreationTool.bat
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+English · Español · Technical details · Detalles técnicos
+
+## Main files
+
+- `MediaCreationTool.bat`
+- `MediaCreationTool.sh`
+- `bypass11/Quick_11_iso_esd_wim_TPM_toggle.bat`
+- `bypass11/Skip_TPM_Check_on_Dynamic_Update.cmd`
+- `bypass11/auto.cmd`
+- `bypass11/windows_update_refresh.bat`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/MediaCreationTool.ba.git
+cd MediaCreationTool.ba
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+./MediaCreationTool.sh                                  # interactive menu, 6 = Exit
+./MediaCreationTool.sh iso 22H2                         # download the iso / esd in the current folder
+./MediaCreationTool.sh auto 11_23H2 Professional en-US  # build the upgrade kit
+./MediaCreationTool.sh usb official11                   # download the image and write it to usb
+./MediaCreationTool.sh --dry-run iso 1909               # resolve the link and check it is alive
+2018.10.10: reinstated 1809 [RS5]! using native xml patching for products.xml; fixed syntax bug with exit/b
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/MediaCreationTool.ba`
+- GitLab: `BENDER_5000/MediaCreationTool.ba`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
