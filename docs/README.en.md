@@ -1,5 +1,7 @@
 # MediaCreationTool.bat
 
+![Logo](logo.svg)
+
 Project **MediaCreationTool.bat**, available for Linux, Windows, Android (APK) and Termux.
 
 - Source: https://github.com/BENDER35/MediaCreationTool.bat
